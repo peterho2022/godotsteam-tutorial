@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c1o4ksnln6fhb"]
+
+[ext_resource type="Script" uid="uid://jjpfl81eg0yt" path="res://0_steam_initialization/steam_init.gd" id="1_2rxg1"]
+
+[node name="SteamInit" type="Node2D" unique_id=1520887479]
+script = ExtResource("1_2rxg1")
