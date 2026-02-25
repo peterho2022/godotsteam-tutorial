@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://6r6gfbdjwdt4"]
+
+[ext_resource type="Script" uid="uid://dmdqvcxkb2i2w" path="res://2_networking_and_sync/main.gd" id="1_2oeb2"]
+
+[node name="Main" type="CanvasLayer" unique_id=1479234232]
+script = ExtResource("1_2oeb2")
+
+[node name="RefreshButton" type="Button" parent="." unique_id=1988785839]
+offset_left = 192.0
+offset_top = 96.0
+offset_right = 264.0
+offset_bottom = 127.0
+text = "重新整理"
+
+[node name="CreateLobbyButton" type="Button" parent="." unique_id=1859312741]
+offset_left = 192.0
+offset_top = 32.0
+offset_right = 264.0
+offset_bottom = 63.0
+text = "建立房間"
+
+[node name="LobbyListContainer" type="VBoxContainer" parent="." unique_id=92031336]
+offset_right = 40.0
+offset_bottom = 40.0

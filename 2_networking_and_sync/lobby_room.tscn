@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bd4bljfi48bj1"]
+
+[ext_resource type="Script" uid="uid://dpqe6mohm1rlg" path="res://2_networking_and_sync/lobby_room.gd" id="1_qbo5h"]
+
+[node name="LobbyRoom" type="CanvasLayer" unique_id=120723622]
+script = ExtResource("1_qbo5h")
+
+[node name="LobbyTitle" type="Label" parent="." unique_id=1557087713]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 56.0
+offset_bottom = 39.0
+
+[node name="MemberList" type="VBoxContainer" parent="." unique_id=400928657]
+offset_left = 16.0
+offset_top = 48.0
+offset_right = 56.0
+offset_bottom = 88.0
+
+[node name="StartButton" type="Button" parent="." unique_id=2087769420]
+offset_left = 192.0
+offset_top = 32.0
+offset_right = 264.0
+offset_bottom = 63.0
+text = "開始遊戲"

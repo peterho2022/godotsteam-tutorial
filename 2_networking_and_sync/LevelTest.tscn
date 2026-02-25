@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c1goqurnor52q"]
+
+[ext_resource type="Script" uid="uid://10821xrqbyyg" path="res://2_networking_and_sync/level_test.gd" id="1_t1n63"]
+[ext_resource type="PackedScene" uid="uid://bfktno2jvddaq" path="res://2_networking_and_sync/player.tscn" id="2_agoh7"]
+
+[node name="LevelTest" type="Node2D" unique_id=870150728]
+script = ExtResource("1_t1n63")
+player_scene = ExtResource("2_agoh7")
+
+[node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=694923300]
+_spawnable_scenes = PackedStringArray("uid://bfktno2jvddaq")
+spawn_path = NodePath("..")
