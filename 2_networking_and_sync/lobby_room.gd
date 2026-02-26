@@ -18,8 +18,6 @@ func _ready() -> void:
 	
 	_update_lobby_display()
 
-# --- 訊號處理區 ---
-
 func _on_network_changed(_id = 0):
 	# 當有人連線或斷線時更新介面
 	_update_lobby_display()
