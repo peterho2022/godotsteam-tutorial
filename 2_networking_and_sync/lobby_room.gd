@@ -72,8 +72,6 @@ func _add_member_label(text_content: String):
 	label.text = " " + text_content
 	member_list.add_child(label)
 
-# --- [關鍵] 遊戲開始與場景同步 ---
-
 func _on_start_button_pressed():
 	# 使用 rpc 呼叫 start_game 函式
 	rpc("start_game")
